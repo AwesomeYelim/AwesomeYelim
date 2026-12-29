@@ -1,4 +1,4 @@
-<a href="https://jiran-ylhong.namo.site"><img align="right" vspace="8" width="380" src="https://raw.githubusercontent.com/AwesomeYelim/AwesomeYelim/main/assets/ship.svg" alt="Kubernetes, Docker, Azure, AKS, EKS, OpenShift 로고가 붙은 컨테이너를 실은 배"></a>
+<a href="https://jiran-ylhong.namo.site"><img align="right" width="380" src="https://raw.githubusercontent.com/AwesomeYelim/AwesomeYelim/main/assets/ship.svg" alt="Kubernetes, Docker, Azure, AKS, EKS, OpenShift 로고가 붙은 컨테이너를 실은 배"></a>
 
 ### Go로 보안 점검 제품을 개발합니다
 

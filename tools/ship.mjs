@@ -5,7 +5,8 @@ import { readFile, writeFile } from "node:fs/promises";
 const LOGOS = JSON.parse(await readFile(new URL("./logos.json", import.meta.url), "utf8"));
 const OUT = new URL("../assets/ship.svg", import.meta.url);
 
-const WIDTH = 846, HEIGHT = 460;
+// GAP 은 그림 아래의 투명한 여백. 폰에서 바로 밑에 오는 제목이 그림에 붙지 않게 한다
+const WIDTH = 846, HEIGHT = 460, GAP = 28;
 const YAW = 32, SWING = 10, PITCH = 23, SECONDS = 13, STEPS = 24;
 
 // 앞면, 오른쪽 면, 윗면에 붙는 로고. 위 칸부터 적는다
@@ -290,9 +291,9 @@ const scale = Math.min((WIDTH - 72) / (right - left), (HEIGHT - 44) / (bottom - 
 const scene = new Scene(scale), body = draw(scene);
 const center = `translate(${num(WIDTH / 2 - ((left + right) / 2) * scale)} ${num(HEIGHT / 2 - ((top + bottom) / 2) * scale)})`;
 
-await writeFile(OUT, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${WIDTH} ${HEIGHT}" width="${WIDTH}" height="${HEIGHT}">`
+await writeFile(OUT, `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${WIDTH} ${HEIGHT + GAP}" width="${WIDTH}" height="${HEIGHT + GAP}">`
   + `<style>${MOTION}${scene.motion.join("")}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><defs>${defs()}</defs>`
-  + `<rect width="${WIDTH}" height="${HEIGHT}" rx="14" fill="${COLOR.bg}"/>`
+  + `<svg width="${WIDTH}" height="${HEIGHT}"><rect width="${WIDTH}" height="${HEIGHT}" rx="14" fill="${COLOR.bg}"/>`
   + `<ellipse cx="${WIDTH / 2}" cy="${HEIGHT * 0.52}" rx="${WIDTH * 0.47}" ry="${HEIGHT * 0.5}" fill="url(#gl)"/>`
-  + `<g transform="${center}"><g class="fl">${body}</g></g></svg>`);
+  + `<g transform="${center}"><g class="fl">${body}</g></g></svg></svg>`);
 console.log("assets/ship.svg 를 다시 만듦");
