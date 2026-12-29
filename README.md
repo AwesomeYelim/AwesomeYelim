@@ -19,8 +19,8 @@ UI 개발로 시작해 2024년부터 코어 개발을 하고 있습니다.
 
 <p align="center"><a href="https://jiran-ylhong.namo.site"><picture><source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/AwesomeYelim/AwesomeYelim/main/assets/globe-phone.svg"><img src="https://raw.githubusercontent.com/AwesomeYelim/AwesomeYelim/main/assets/globe.svg" alt="프로젝트 화면이 붙어 천천히 도는 지구본과 그 둘레를 도는 컨테이너선"></picture></a></p>
 
-<p align="center"><small><a href="https://easy-preparation.vercel.app">easyPreparation</a> &nbsp; QUESTBOARD &nbsp; <a href="https://faithscore-one.vercel.app">FAITHSCORE</a> &nbsp; <a href="https://sauner-opal.vercel.app">사우나&nbsp;24시</a> &nbsp; <a href="https://nativity-five.vercel.app">NATIVITY</a><br>
-<a href="https://vocanism.vercel.app">vocanism</a> &nbsp; <a href="https://raccoon-quiz.vercel.app">raccoon-quiz</a> &nbsp; <a href="https://github.com/AwesomeYelim/melody-sheet">melody-sheet</a> &nbsp; <a href="https://dongnam-llc.vercel.app">llc</a> &nbsp; <a href="https://awesomeyelim.github.io/PowerSearchEngine">PowerSearchEngine</a></small></p>
+<p align="center"><a href="https://easy-preparation.vercel.app">easyPreparation</a> &nbsp; QUESTBOARD &nbsp; <a href="https://faithscore-one.vercel.app">FAITHSCORE</a> &nbsp; <a href="https://sauner-opal.vercel.app">사우나&nbsp;24시</a> &nbsp; <a href="https://nativity-five.vercel.app">NATIVITY</a><br>
+<a href="https://vocanism.vercel.app">vocanism</a> &nbsp; <a href="https://raccoon-quiz.vercel.app">raccoon-quiz</a> &nbsp; <a href="https://github.com/AwesomeYelim/melody-sheet">melody-sheet</a> &nbsp; <a href="https://dongnam-llc.vercel.app">llc</a> &nbsp; <a href="https://awesomeyelim.github.io/PowerSearchEngine">PowerSearchEngine</a></p>
 
 ### 기술
 
